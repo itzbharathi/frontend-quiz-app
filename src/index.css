@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* page background (radial gradient) */
+html, body, #root { height: 100%; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(1200px 400px at 10% 10%, rgba(95,191,255,0.12), transparent 15%),
+              linear-gradient(90deg,#dbeefe 0%, #f7fbff 30%, #e4f7ff 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* heading font */
+.h-display { font-family: "Playfair Display", serif; }
+
+/* small helpers */
+.btn-ghost {
+  @apply inline-flex items-center justify-center px-3 py-2 rounded-md bg-white/60 border border-slate-200;
+}
+.shadow-soft { box-shadow: 0 30px 60px rgba(31,118,200,0.06); }
+/* Exact Figma heading style */
+/* EXACT FIGMA TITLE */
+.heading-figma {
+  font-family: "Playfair Display", serif !important;
+  font-style: italic !important;
+  font-weight: 600 !important;
+
+  /* Figma sizing */
+  font-size: 64px !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.8px !important;
+
+  /* Figma gradient */
+  background: linear-gradient(
+    90deg,
+    #1b3f57 0%,    /* left dark navy-blue */
+    #347ba0 40%,   /* mid-blue */
+    #5cb4d8 100%   /* bright teal */
+  );
+  -webkit-background-clip: text;
+  color: transparent;
+
+  /* Soft shadow exactly like figma */
+  text-shadow: 0px 1px 2px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 768px) {
+  .heading-figma {
+    font-size: 42px !important;
+  }
+}
