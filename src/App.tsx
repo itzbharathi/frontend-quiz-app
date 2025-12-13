@@ -1,7 +1,6 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import QuizCard from "./components/QuizCard";
-import ProgressBar from "./components/ProgressBar";
 import Question from "./components/Question";
 import Score from "./components/Score";
 import FloatingMascot from "./components/FloatingMascot";
