@@ -3,7 +3,6 @@ import React from "react";
 type Props = { current: number; total: number };
 
 const ProgressBar: React.FC<Props> = ({ current, total }) => {
-  const pct = Math.round(((current + 1) / total) * 100);
   return (
     <div className="mt-10 mb-6 flex justify-center gap-4">
       <div className="flex items-center justify-center gap-4 mb-4">
